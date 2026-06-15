@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cancel Booking</title>
+<link rel="stylesheet" href="booking-cancel.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Cancel Booking</h2>
+
+        <div class="form-group">
+
+            <label>Booking ID</label>
+
+            <input
+                type="text"
+                id="bookingId"
+                placeholder="Enter Booking ID">
+
+        </div>
+
+        <button onclick="cancelBooking()">
+            Cancel Booking
+        </button>
+
+        <p id="message"></p>
+
+    </div>
+
+</div>
+
+<script src="booking-cancel.js"></script>
+
+</body>
+</html>

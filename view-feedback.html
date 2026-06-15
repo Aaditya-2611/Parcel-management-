@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Feedback</title>
+<link rel="stylesheet" href="view-feedback.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Customer Feedback Details</h2>
+
+        <div class="filter-section">
+
+            <input type="text"
+                   id="orderIdFilter"
+                   placeholder="Order ID">
+
+            <input type="text"
+                   id="customerFilter"
+                   placeholder="Customer Name">
+
+            <select id="ratingFilter">
+                <option value="">All Ratings</option>
+                <option value="5">5 Star</option>
+                <option value="4">4 Star</option>
+                <option value="3">3 Star</option>
+                <option value="2">2 Star</option>
+                <option value="1">1 Star</option>
+            </select>
+
+            <button onclick="applyFilters()">
+                Search
+            </button>
+
+        </div>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer Name</th>
+                    <th>Feedback Description</th>
+                    <th>Rating</th>
+                    <th>Date & Time</th>
+                </tr>
+            </thead>
+
+            <tbody id="feedbackTableBody">
+            </tbody>
+
+        </table>
+
+        <div class="pagination">
+
+            <button onclick="previousPage()">
+                Previous
+            </button>
+
+            <span id="pageInfo"></span>
+
+            <button onclick="nextPage()">
+                Next
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="view-feedback.js"></script>
+
+</body>
+</html>
